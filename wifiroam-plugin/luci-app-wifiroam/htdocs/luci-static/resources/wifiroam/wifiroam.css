@@ -54,13 +54,13 @@
 }
 .wr-topo-wrap {
     overflow: auto;
-    border: 1px solid var(--border-color-medium, #ddd);
+    border: 1px solid var(--wr-border);
     border-radius: 6px;
-    background-color: var(--background-color-high, #fff);
-    background-image: radial-gradient(#e6ebf0 1px, transparent 1px);
+    background-color: var(--wr-bg);
+    background-image: radial-gradient(var(--wr-border) 1px, transparent 1px);
     background-size: 22px 22px;
-    --wr-link: #90a4ae;
-    --wr-aplink: #546e7a;
+    --wr-link: var(--wr-muted);
+    --wr-aplink: var(--wr-primary);
 }
 .wr-topo-wrap svg {
     display: block;
@@ -79,17 +79,17 @@
 .wr-node .wr-label {
     font-size: 12.5px;
     font-weight: 600;
-    fill: #263238;
+    fill: var(--wr-text-strong);
     paint-order: stroke;
-    stroke: #fff;
+    stroke: var(--wr-bg);
     stroke-width: 3.5px;
     stroke-linejoin: round;
 }
 .wr-node .wr-sub {
     font-size: 10.5px;
-    fill: #90a4ae;
+    fill: var(--wr-muted);
     paint-order: stroke;
-    stroke: #fff;
+    stroke: var(--wr-bg);
     stroke-width: 3px;
     stroke-linejoin: round;
 }
@@ -161,12 +161,12 @@
         stroke 0.15s;
 }
 .wr-pencil:hover rect {
-    fill: #e3f2fd;
-    stroke: #1565c0;
+    fill: var(--wr-bg-soft);
+    stroke: var(--wr-primary);
 }
 .wr-pencil:hover line,
 .wr-pencil:hover path {
-    stroke: #1565c0;
+    stroke: var(--wr-primary);
 }
 .wr-topo-wrap.wr-flash {
     animation: wr-flash 0.9s ease-out;
@@ -184,70 +184,33 @@
     padding: 0.12em 0.3em;
 }
 .wr-topo-wrap.wr-theme-classic {
-    background-color: #fff;
-    background-image: radial-gradient(#e6ebf0 1px, transparent 1px);
+    background-color: var(--wr-bg);
+    background-image: radial-gradient(var(--wr-border) 1px, transparent 1px);
     background-size: 22px 22px;
-    border-color: #e6ebf0;
+    border-color: var(--wr-border);
 }
 .wr-topo-wrap.wr-theme-map {
-    --wr-link: #c3cad6;
-    --wr-aplink: #9aa5b5;
-    background-color: #f7f8fb;
-    background-image: radial-gradient(#dfe4ec 1px, transparent 1px);
+    background-color: var(--wr-bg);
+    background-image: radial-gradient(var(--wr-border) 1px, transparent 1px);
     background-size: 18px 18px;
-    border-color: #e3e7ef;
-}
-.wr-topo-wrap.wr-theme-dark {
-    --wr-link: #3d5a80;
-    --wr-aplink: #4b7fbf;
-    background-color: #0c1422;
-    background-image: radial-gradient(#1b2a41 1px, transparent 1px);
-    background-size: 20px 20px;
-    border-color: #1d2c44;
+    border-color: var(--wr-border);
 }
 .wr-topo-wrap.wr-theme-minimal {
-    --wr-link: #d9e0e9;
-    --wr-aplink: #bcc7d4;
     background-image: none;
-    background-color: #fff;
-    border-color: #e9edf2;
+    background-color: var(--wr-bg);
+    border-color: var(--wr-border);
 }
 .wr-theme-map .wr-node .wr-label {
-    fill: #1f2937;
+    fill: var(--wr-text-strong);
     font-weight: 700;
     stroke: none;
 }
 .wr-theme-map .wr-node .wr-sub {
-    fill: #98a2b3;
+    fill: var(--wr-muted);
     stroke: none;
 }
 .wr-theme-map .wr-node:hover .wr-label {
-    fill: #7a5cf0;
-}
-.wr-theme-dark .wr-node .wr-label {
-    fill: #e9f1fb;
-    stroke: #0c1422;
-}
-.wr-theme-dark .wr-node .wr-sub {
-    fill: #8aa3c2;
-    stroke: #0c1422;
-}
-.wr-theme-dark .wr-node:hover .wr-label {
-    fill: #7cc4ff;
-}
-.wr-theme-dark .wr-cl-card {
-    fill: #14233a;
-}
-.wr-theme-dark .wr-cl-card.wr-wired {
-    stroke: #33507c;
-}
-.wr-theme-dark .wr-pencil rect {
-    fill: #14233a;
-    stroke: #33507c;
-}
-.wr-theme-dark .wr-pencil line,
-.wr-theme-dark .wr-pencil path {
-    stroke: #8aa3c2;
+    fill: var(--wr-primary);
 }
 .wr-theme-minimal .wr-node .wr-label {
     font-weight: 600;
@@ -935,7 +898,7 @@ input.wr-switch-input:disabled {
 }
 .wr-node:hover .wr-label,
 .wr-pencil:hover path {
-    fill: #1565c0;
+    fill: var(--wr-primary);
 }
 .wr-theme-map .wr-cl-card,
 .wr-theme-minimal .wr-cl-card {
@@ -1197,38 +1160,38 @@ input.wr-switch-input:checked {
     color: var(--wr-danger);
 }
 
-/* Auto topology theme: follows the active LuCI theme. */
-.wr-topo-wrap.wr-theme-auto {
-    --wr-link: var(--wr-border-strong);
-    --wr-aplink: var(--wr-primary);
-    background-color: var(--wr-bg);
-    background-image: radial-gradient(var(--wr-border) 1px, transparent 1px);
-    background-size: 22px 22px;
-    border-color: var(--wr-border);
+/* Topology drawing follows the active theme in every skin. */
+.wr-legend span::before {
+    border-top-color: var(--wr-border-strong);
 }
-.wr-theme-auto .wr-node .wr-label {
-    fill: var(--wr-text-strong);
-    stroke: var(--wr-bg);
+.wr-legend .wr-lg-wifi::before {
+    border-top-color: var(--wr-muted);
 }
-.wr-theme-auto .wr-node .wr-sub {
-    fill: var(--wr-muted);
-    stroke: var(--wr-bg);
-}
-.wr-theme-auto .wr-node:hover .wr-label {
-    fill: var(--wr-primary);
-}
-.wr-theme-auto .wr-cl-card {
+.wr-topo-wrap .wr-cl-card {
     fill: var(--wr-bg);
 }
-.wr-theme-auto .wr-cl-card.wr-wired {
+.wr-topo-wrap .wr-cl-card.wr-wired {
     stroke: var(--wr-border-strong);
 }
-.wr-theme-auto .wr-pencil rect {
+.wr-topo-wrap .wr-pencil rect {
     fill: var(--wr-bg);
     stroke: var(--wr-border);
 }
-.wr-theme-auto .wr-pencil line,
-.wr-theme-auto .wr-pencil path {
+.wr-topo-wrap .wr-pencil line,
+.wr-topo-wrap .wr-pencil path {
     stroke: var(--wr-muted);
 }
-
+.wr-topo-wrap .wr-pencil:hover rect {
+    fill: var(--wr-bg-soft);
+    stroke: var(--wr-primary);
+}
+.wr-topo-wrap .wr-pencil:hover line,
+.wr-topo-wrap .wr-pencil:hover path {
+    stroke: var(--wr-primary);
+}
+.wr-topo-wrap .wr-toggle line {
+    stroke: var(--wr-muted);
+}
+.wr-topo-wrap .wr-toggle circle {
+    fill: var(--wr-primary);
+}

@@ -31,16 +31,6 @@ var LAY = {
     clPerRow: 5,
 };
 var THEMES = {
-    auto: {
-        label: 'Auto',
-        ap: 'card',
-        client: 'card',
-        linkTop: 52,
-        apG: ['#ffffff', '#f5f5f5'],
-        capG: ['#ffffff', '#f5f5f5'],
-        apStroke: '#b9c7d6',
-        capStroke: '#2e7d32',
-    },
     classic: {
         label: 'Classic',
         ap: 'icon',
@@ -61,16 +51,6 @@ var THEMES = {
         apStroke: '#3f9e8a',
         capStroke: '#7a5cf0',
     },
-    dark: {
-        label: 'Dark',
-        ap: 'icon',
-        client: 'card',
-        linkTop: 86,
-        apG: ['#1b2c46', '#122036'],
-        capG: ['#133a2b', '#0f2b21'],
-        apStroke: '#4b7fbf',
-        capStroke: '#3fae8f',
-    },
     minimal: {
         label: 'Minimal',
         ap: 'icon',
@@ -82,7 +62,7 @@ var THEMES = {
         capStroke: '#9bd0b6',
     },
 };
-var THEME_IDS = ['auto', 'classic', 'map', 'dark', 'minimal'];
+var THEME_IDS = ['classic', 'map', 'minimal'];
 function themeColor(names, fallback) {
     var cs = window.getComputedStyle(document.documentElement);
     for (var i = 0; i < names.length; i++) {
@@ -92,26 +72,17 @@ function themeColor(names, fallback) {
     return fallback;
 }
 function resolveTheme(id) {
-    var th = THEMES[id] || THEMES.map;
-    if (id !== 'auto') return th;
+    var base = THEMES[id] || THEMES.map;
     var bg = themeColor(['--wr-bg', '--background-color-high', '--surface-color'], '#fff');
     var soft = themeColor(
         ['--wr-bg-soft', '--background-color-medium', '--surface-muted'],
         '#f5f5f5',
     );
-    return {
-        label: th.label,
-        ap: 'card',
-        client: 'card',
-        linkTop: 52,
-        apG: [bg, soft],
-        capG: [bg, soft],
-        apStroke: themeColor(
-            ['--wr-border-strong', '--border-color-high', '--border-strong', '--border-color'],
-            '#b9c7d6',
-        ),
-        capStroke: themeColor(['--wr-success', '--success-color-high', '--success'], '#2e7d32'),
-    };
+    var th = {};
+    for (var key in base) th[key] = base[key];
+    th.apG = [bg, soft];
+    th.capG = [bg, soft];
+    return th;
 }
 var ROUTER_ART = [
     {
@@ -2584,12 +2555,12 @@ return view.extend({
                 self._ratesRedraw = null;
             });
     },
-    // Redraw the auto theme when the LuCI theme (or its dark mode) changes.
+    // Redraw the topology when the LuCI theme (or its dark mode) changes.
     watchTheme: function () {
         if (this._themeWatch) return;
         var self = this;
         this._themeWatch = new MutationObserver(function () {
-            if (self.themeId === 'auto' && !self.modalOpen) self.redraw();
+            if (!self.modalOpen) self.redraw();
         });
         this._themeWatch.observe(document.documentElement, {
             attributes: true,
@@ -2598,7 +2569,7 @@ return view.extend({
         if (window.matchMedia) {
             var mq = window.matchMedia('(prefers-color-scheme: dark)');
             var onChange = function () {
-                if (self.themeId === 'auto' && !self.modalOpen) self.redraw();
+                if (!self.modalOpen) self.redraw();
             };
             if (mq.addEventListener) mq.addEventListener('change', onChange);
             else if (mq.addListener) mq.addListener(onChange);
@@ -2616,7 +2587,7 @@ return view.extend({
             try {
                 saved = window.localStorage.getItem('wr.topo.theme');
             } catch (e) {}
-            this.themeId = THEMES[saved] ? saved : 'auto';
+            this.themeId = THEMES[saved] ? saved : 'map';
         }
         this.watchTheme();
         poll.add(L.bind(this.fetch, this), 15);
