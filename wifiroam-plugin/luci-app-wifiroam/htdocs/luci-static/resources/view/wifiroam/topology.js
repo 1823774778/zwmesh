@@ -31,6 +31,16 @@ var LAY = {
     clPerRow: 5,
 };
 var THEMES = {
+    auto: {
+        label: 'Auto',
+        ap: 'card',
+        client: 'card',
+        linkTop: 52,
+        apG: ['#ffffff', '#f5f5f5'],
+        capG: ['#ffffff', '#f5f5f5'],
+        apStroke: '#b9c7d6',
+        capStroke: '#2e7d32',
+    },
     classic: {
         label: 'Classic',
         ap: 'icon',
@@ -72,7 +82,37 @@ var THEMES = {
         capStroke: '#9bd0b6',
     },
 };
-var THEME_IDS = ['classic', 'map', 'dark', 'minimal'];
+var THEME_IDS = ['auto', 'classic', 'map', 'dark', 'minimal'];
+function themeColor(names, fallback) {
+    var cs = window.getComputedStyle(document.documentElement);
+    for (var i = 0; i < names.length; i++) {
+        var value = cs.getPropertyValue(names[i]);
+        if (value && value.trim()) return value.trim();
+    }
+    return fallback;
+}
+function resolveTheme(id) {
+    var th = THEMES[id] || THEMES.map;
+    if (id !== 'auto') return th;
+    var bg = themeColor(['--wr-bg', '--background-color-high', '--surface-color'], '#fff');
+    var soft = themeColor(
+        ['--wr-bg-soft', '--background-color-medium', '--surface-muted'],
+        '#f5f5f5',
+    );
+    return {
+        label: th.label,
+        ap: 'card',
+        client: 'card',
+        linkTop: 52,
+        apG: [bg, soft],
+        capG: [bg, soft],
+        apStroke: themeColor(
+            ['--wr-border-strong', '--border-color-high', '--border-strong', '--border-color'],
+            '#b9c7d6',
+        ),
+        capStroke: themeColor(['--wr-success', '--success-color-high', '--success'], '#2e7d32'),
+    };
+}
 var ROUTER_ART = [
     {
         name: 'Super Gateway S20P',
@@ -1269,7 +1309,7 @@ return view.extend({
         var lay = this.layout();
         var pos = lay.pos;
         var self = this;
-        var th = THEMES[this.themeId] || THEMES.map;
+        var th = resolveTheme(this.themeId);
         THEME_IDS.forEach(function (id) {
             box.classList.toggle('wr-theme-' + id, THEMES[self.themeId] && id === self.themeId);
         });
@@ -2544,6 +2584,26 @@ return view.extend({
                 self._ratesRedraw = null;
             });
     },
+    // Redraw the auto theme when the LuCI theme (or its dark mode) changes.
+    watchTheme: function () {
+        if (this._themeWatch) return;
+        var self = this;
+        this._themeWatch = new MutationObserver(function () {
+            if (self.themeId === 'auto' && !self.modalOpen) self.redraw();
+        });
+        this._themeWatch.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['data-darkmode', 'data-theme', 'data-argon-mode'],
+        });
+        if (window.matchMedia) {
+            var mq = window.matchMedia('(prefers-color-scheme: dark)');
+            var onChange = function () {
+                if (self.themeId === 'auto' && !self.modalOpen) self.redraw();
+            };
+            if (mq.addEventListener) mq.addEventListener('change', onChange);
+            else if (mq.addListener) mq.addListener(onChange);
+        }
+    },
     // ---- Page entry point ----
     render: function (data) {
         this.topo = data[0];
@@ -2556,8 +2616,9 @@ return view.extend({
             try {
                 saved = window.localStorage.getItem('wr.topo.theme');
             } catch (e) {}
-            this.themeId = THEMES[saved] ? saved : 'map';
+            this.themeId = THEMES[saved] ? saved : 'auto';
         }
+        this.watchTheme();
         poll.add(L.bind(this.fetch, this), 15);
         var hint = null;
         if (!this.topo)

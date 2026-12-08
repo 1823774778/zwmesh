@@ -1145,4 +1145,7 @@ msgstr "日"
 msgid "Device did not join in time. Make sure it is powered on and connected to the same LAN."
 msgstr "设备未在时限内加入，请确认设备已开机并连接到同一 LAN。"
 
+msgid "Auto"
+msgstr "跟随主题"
+
 

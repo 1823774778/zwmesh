@@ -34,41 +34,12 @@
 
 return baseclass.extend({
     css: function () {
-        this.watchDark();
         return E('link', {
             rel: 'stylesheet',
             href: L.resource('wifiroam/wifiroam.css') + '?v=' + this.CSS_VER,
         });
     },
-    CSS_VER: '20261115e',
-    isDark: function () {
-        var de = document.documentElement;
-        var dm = de.getAttribute('data-darkmode');
-        if (dm === 'true') return true;
-        if (dm === 'false') return false;
-        var t = de.getAttribute('data-theme');
-        if (t === 'dark') return true;
-        if (t === 'light') return false;
-        return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-    },
-    watchDark: function () {
-        if (this._darkWatch) return;
-        this._darkWatch = true;
-        var self = this;
-        var apply = function () {
-            if (document.body) document.body.classList.toggle('wr-dark', self.isDark());
-        };
-        apply();
-        new MutationObserver(apply).observe(document.documentElement, {
-            attributes: true,
-            attributeFilter: ['data-darkmode', 'data-theme'],
-        });
-        if (window.matchMedia) {
-            var mq = window.matchMedia('(prefers-color-scheme: dark)');
-            if (mq.addEventListener) mq.addEventListener('change', apply);
-            else if (mq.addListener) mq.addListener(apply);
-        }
-    },
+    CSS_VER: '20261208a',
     // ubus: every daemon call goes through here (object 'wifiroam').
     call: function (method, args) {
         args = args || {};
