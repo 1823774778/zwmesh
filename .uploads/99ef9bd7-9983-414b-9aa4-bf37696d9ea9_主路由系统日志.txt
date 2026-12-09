@@ -1,0 +1,1000 @@
+[2026年12月9日 GMT+8 15:12:45] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:12:51] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:14:05] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:16:57] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:17:03] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:17:06] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: dns.msftncsi.com
+[2026年12月9日 GMT+8 15:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 15:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:18:18] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:21:09] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:21:15] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:21:40] daemon.info: ucode[5904]: wifiroam: self: DC:D8:7C:54:4A:1D 192.168.10.1 XWRT
+[2026年12月9日 GMT+8 15:21:40] daemon.info: ucode[5904]: wifiroam: ban: 0 device(s) blocked
+[2026年12月9日 GMT+8 15:21:40] daemon.info: ucode[5904]: wifiroam: started role=cap
+[2026年12月9日 GMT+8 15:22:24] daemon.info: ucode[5904]: wifiroam: event paired DC:D8:7C:5B:79:70 - 192.168.10.111
+[2026年12月9日 GMT+8 15:22:27] daemon.info: dnsmasq-dhcp[1]: DHCPRELEASE(br-lan) 192.168.10.111 dc:d8:7c:5b:79:6f
+[2026年12月9日 GMT+8 15:22:27] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 15:22:27] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 15:22:27] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 15:22:27] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70 XWRTtest
+[2026年12月9日 GMT+8 15:22:29] daemon.info: ucode[6920]: wifiroam: self: DC:D8:7C:54:4A:1D 192.168.10.1 XWRT
+[2026年12月9日 GMT+8 15:22:29] daemon.info: ucode[6920]: wifiroam: ban: 0 device(s) blocked
+[2026年12月9日 GMT+8 15:22:29] daemon.info: ucode[6920]: wifiroam: started role=cap
+[2026年12月9日 GMT+8 15:22:30] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.2.194 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPNAK(br-lan) 192.168.2.194 10:ff:e0:e5:11:9f wrong address
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.2.194 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPNAK(br-lan) 192.168.2.194 10:ff:e0:e5:11:9f wrong address
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.194 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.194 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.194 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.194 10:ff:e0:e5:11:9f DESKTOP-9NUQH4K
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.194 10:ff:e0:e5:11:9f
+[2026年12月9日 GMT+8 15:22:31] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.194 10:ff:e0:e5:11:9f DESKTOP-9NUQH4K
+[2026年12月9日 GMT+8 15:22:33] daemon.info: ucode[6920]: wifiroam: event ap_online DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 15:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:24:07] daemon.err: hostapd: phy0-ap0: nl80211: kernel reports: key addition failed
+[2026年12月9日 GMT+8 15:24:07] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 15:24:07] daemon.notice: hostapd: phy0-ap0: AP-STA-CONNECTED be:ca:4f:99:d2:9b auth_alg=ft
+[2026年12月9日 GMT+8 15:24:07] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.2.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:24:07] daemon.info: dnsmasq-dhcp[1]: DHCPNAK(br-lan) 192.168.2.235 be:ca:4f:99:d2:9b wrong address
+[2026年12月9日 GMT+8 15:24:07] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:24:07] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:24:07] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:24:07] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b Xiaomi-15-Pro
+[2026年12月9日 GMT+8 15:24:10] daemon.info: ucode[6920]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 15:24:10] daemon.info: ucode[6920]: wifiroam: event roam_move BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest → XWRT
+[2026年12月9日 GMT+8 15:25:21] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:25:27] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:26:20] daemon.info: ucode[6920]: wifiroam: event backhaul_apply  - ver=1 wireless
+[2026年12月9日 GMT+8 15:26:20] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 15:26:20] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 15:26:20] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 15:26:20] daemon.info: ucode[6920]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 15:26:42] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:27:44] daemon.info: ucode[6920]: wifiroam: event backhaul_apply  - ver=2 wireless
+[2026年12月9日 GMT+8 15:27:44] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 15:27:44] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 15:27:44] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 15:27:44] daemon.info: ucode[6920]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 15:27:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:27:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:27:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:29:33] daemon.info: ucode[6920]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 15:29:34] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:29:40] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:30:15] daemon.info: ucode[6920]: wifiroam: event roam_apply  - ver=2 ssids=3
+[2026年12月9日 GMT+8 15:30:15] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 15:30:15] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 15:30:15] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 15:30:15] daemon.info: ucode[6920]: wifiroam: wifi reload rc=0
+[2026年12月9日 GMT+8 15:30:54] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:33:16] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:33:46] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:33:53] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:35:07] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:37:58] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:38:05] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:38:09] daemon.info: ucode[6920]: wifiroam: event roam_steer BE:CA:4F:99:D2:9B Xiaomi-15-Pro rssi=-76 < -70
+[2026年12月9日 GMT+8 15:38:09] daemon.notice: hostapd: phy0-ap0: BSS-TM-RESP be:ca:4f:99:d2:9b status_code=7 bss_termination_delay=0
+[2026年12月9日 GMT+8 15:38:10] daemon.notice: hostapd: phy0-ap0: AP-STA-DISCONNECTED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:38:10] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: disassociated due to inactivity
+[2026年12月9日 GMT+8 15:38:11] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:38:11] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b Xiaomi-15-Pro
+[2026年12月9日 GMT+8 15:38:11] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: deauthenticated due to inactivity (timer DEAUTH/REMOVE)
+[2026年12月9日 GMT+8 15:38:13] daemon.info: ucode[6920]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 15:38:13] daemon.info: ucode[6920]: wifiroam: event roam_move BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT → XWRTtest
+[2026年12月9日 GMT+8 15:38:20] daemon.info: ucode[6920]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 15:39:19] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:42:10] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:42:18] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:43:23] daemon.info: ucode[6920]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 15:43:31] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:43:48] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 15:43:48] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 15:43:48] daemon.notice: hostapd: phy2-ap0: AP-STA-CONNECTED e6:74:4d:f1:47:a3 auth_alg=open
+[2026年12月9日 GMT+8 15:43:48] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 RADIUS: starting accounting session 10B604A29F896FBD
+[2026年12月9日 GMT+8 15:43:48] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 15:43:48] daemon.notice: hostapd: phy2-ap0: EAPOL-4WAY-HS-COMPLETED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 15:43:49] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 15:43:49] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3 Xiaomi-15-Pro
+[2026年12月9日 GMT+8 15:43:50] daemon.info: ucode[6920]: wifiroam: event client_join E6:74:4D:F1:47:A3 Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 15:46:22] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:46:30] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:47:43] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:47:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:47:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:47:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:50:34] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:50:42] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:51:56] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:52:08] user.notice: adblock-fast: [ERROR] The adblock-fast is currently disabled!
+[2026年12月9日 GMT+8 15:52:08] user.notice: adblock-fast: Run the following commands before starting service again:
+[2026年12月9日 GMT+8 15:52:08] user.notice: adblock-fast: uci set adblock-fast.config.enabled='1'; uci commit adblock-fast;
+[2026年12月9日 GMT+8 15:52:39] user.notice: adblock-fast: [WARN] Recommended packages are missing: gawk, grep, sed, coreutils-sort; install them by running:!
+[2026年12月9日 GMT+8 15:52:39] user.notice: adblock-fast: apk update; apk add gawk grep sed coreutils-sort;[INIT] Force-reloading adblock-fast 1.2.4-r4...
+[2026年12月9日 GMT+8 15:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:52:54] user.notice: adblock-fast: [ DL ] Blocked List: AdZero - HaGeZi Light (domains) [✓]
+[2026年12月9日 GMT+8 15:52:55] user.notice: adblock-fast: [PROC] Sorting combined block-list [✓]
+[2026年12月9日 GMT+8 15:53:02] user.notice: adblock-fast: [PROC] Optimizing combined block-list [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [PROC] Removing allowed domains from combined block-list [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [PROC] Formatting combined block-list file [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [PROC] Explicitly allowing domains in dnsmasq.servers [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [PROC] Setting up dnsmasq.servers file [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [PROC] Removing temporary files [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [DNSM] Updating dnsmasq configuration [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [DNSM] Testing dnsmasq.servers configuration [✓]
+[2026年12月9日 GMT+8 15:53:03] user.notice: adblock-fast: [DNSM] Sanity check for dnsmasq.servers TLDs [✓]
+[2026年12月9日 GMT+8 15:53:04] user.notice: adblock-fast: [DNSM] Sanity check for dnsmasq.servers leading dots [✓]
+[2026年12月9日 GMT+8 15:53:04] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[2026年12月9日 GMT+8 15:53:04] daemon.info: dnsmasq: jail (8469) exited with exit: 0
+[2026年12月9日 GMT+8 15:53:07] user.notice: adblock-fast: [DNSM] Restarting dnsmasq [✓]
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 8000
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP DHCPv6 no-Lua TFTP conntrack no-ipset nftset auth DNSSEC no-ID loop-detect inotify dumpfile
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq-dhcp[1]: DHCP, IP range 192.168.10.100 -- 192.168.10.249, lease time 12h
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 2 names
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq[1]: read /tmp/hosts/odhcpd.hosts.lan - 18 names
+[2026年12月9日 GMT+8 15:53:07] daemon.info: dnsmasq-dhcp[1]: read /etc/ethers - 0 addresses
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzlctetvwshhm.online
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzhtrzbnwgqjj.website
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzazz.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zz3r0.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zz.bdstatic.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zyxyfy.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zyv6no-launches.appsflyersdk.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using 88428 more local addresses
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzlctetvwshhm.online
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzhtrzbnwgqjj.website
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zzazz.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zz3r0.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zz.bdstatic.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zyxyfy.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using only locally-known addresses for zyv6no-launches.appsflyersdk.com
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:53:08] daemon.info: dnsmasq[1]: using 88428 more local addresses
+[2026年12月9日 GMT+8 15:53:10] user.notice: adblock-fast: [DNSM] Probing heartbeat.mossdef.org for 10 seconds [✓]
+[2026年12月9日 GMT+8 15:53:11] user.notice: adblock-fast: [STAT] adblock-fast 1.2.4-r4 is blocking 88429 domains (with dnsmasq.servers)
+[2026年12月9日 GMT+8 15:53:11] user.notice: adblock-fast: [WARN] Recommended packages are missing: gawk, grep, sed, coreutils-sort!
+[2026年12月9日 GMT+8 15:53:21] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 15:53:28] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 15:54:01] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[2026年12月9日 GMT+8 15:54:01] daemon.info: dnsmasq: jail (17919) exited with exit: 0
+[2026年12月9日 GMT+8 15:54:01] user.notice: dnsmasq: DNS rebinding protection is active, will discard upstream RFC1918 responses!
+[2026年12月9日 GMT+8 15:54:01] user.notice: dnsmasq: Allowing 127.0.0.0/8 responses
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 8000
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP DHCPv6 no-Lua TFTP conntrack no-ipset nftset auth DNSSEC no-ID loop-detect inotify dumpfile
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq-dhcp[1]: DHCP, IP range 192.168.10.100 -- 192.168.10.249, lease time 12h
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 2 names
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq[1]: read /tmp/hosts/odhcpd.hosts.lan - 18 names
+[2026年12月9日 GMT+8 15:54:03] daemon.info: dnsmasq-dhcp[1]: read /etc/ethers - 0 addresses
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzlctetvwshhm.online
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzhtrzbnwgqjj.website
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzazz.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zz3r0.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zz.bdstatic.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zyxyfy.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zyv6no-launches.appsflyersdk.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using 88428 more local addresses
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzlctetvwshhm.online
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzhtrzbnwgqjj.website
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zzazz.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zz3r0.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zz.bdstatic.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zyxyfy.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using only locally-known addresses for zyv6no-launches.appsflyersdk.com
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:54:04] daemon.info: dnsmasq[1]: using 88428 more local addresses
+[2026年12月9日 GMT+8 15:54:27] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 15:54:47] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:54:55] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:55:31] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 15:55:58] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[2026年12月9日 GMT+8 15:55:58] daemon.info: dnsmasq: jail (19560) exited with exit: 0
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 8000
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP DHCPv6 no-Lua TFTP conntrack no-ipset nftset auth DNSSEC no-ID loop-detect inotify dumpfile
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq-dhcp[1]: DHCP, IP range 192.168.10.100 -- 192.168.10.249, lease time 12h
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 2 names
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: read /tmp/hosts/odhcpd.hosts.lan - 18 names
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq-dhcp[1]: read /etc/ethers - 0 addresses
+[2026年12月9日 GMT+8 15:56:02] daemon.err: dnsmasq[1]: cannot read /var/run/adblock-fast/dnsmasq.servers: No such file or directory
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:56:02] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:56:02] user.notice: adblock-fast: [STOP] Stopping adblock-fast 1.2.4-r4... [✓]
+[2026年12月9日 GMT+8 15:56:02] user.notice: adblock-fast: [WARN] Recommended packages are missing: gawk, grep, sed, coreutils-sort; install them by running:!
+[2026年12月9日 GMT+8 15:56:02] user.notice: adblock-fast: apk update; apk add gawk grep sed coreutils-sort;[INIT] Force-reloading adblock-fast 1.2.4-r4...
+[2026年12月9日 GMT+8 15:56:08] user.notice: adblock-fast: [ DL ] Blocked List: AdZero - HaGeZi Light (domains) [✓]
+[2026年12月9日 GMT+8 15:56:08] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:56:09] user.notice: adblock-fast: [PROC] Sorting combined block-list [✓]
+[2026年12月9日 GMT+8 15:56:16] user.notice: adblock-fast: [PROC] Optimizing combined block-list [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [PROC] Removing allowed domains from combined block-list [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [PROC] Formatting combined block-list file [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [PROC] Explicitly allowing domains in dnsmasq.servers [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [PROC] Setting up dnsmasq.servers file [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [PROC] Removing temporary files [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [DNSM] Updating dnsmasq configuration [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [DNSM] Testing dnsmasq.servers configuration [✓]
+[2026年12月9日 GMT+8 15:56:17] user.notice: adblock-fast: [DNSM] Sanity check for dnsmasq.servers TLDs [✓]
+[2026年12月9日 GMT+8 15:56:18] user.notice: adblock-fast: [DNSM] Sanity check for dnsmasq.servers leading dots [✓]
+[2026年12月9日 GMT+8 15:56:18] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[2026年12月9日 GMT+8 15:56:18] daemon.info: dnsmasq: jail (20935) exited with exit: 0
+[2026年12月9日 GMT+8 15:56:22] user.notice: adblock-fast: [DNSM] Restarting dnsmasq [✓]
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 8000
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP DHCPv6 no-Lua TFTP conntrack no-ipset nftset auth DNSSEC no-ID loop-detect inotify dumpfile
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq-dhcp[1]: DHCP, IP range 192.168.10.100 -- 192.168.10.249, lease time 12h
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 2 names
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: read /tmp/hosts/odhcpd.hosts.lan - 18 names
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq-dhcp[1]: read /etc/ethers - 0 addresses
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzlctetvwshhm.online
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzhtrzbnwgqjj.website
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzazz.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zz3r0.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zz.bdstatic.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zyxyfy.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zyv6no-launches.appsflyersdk.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using 88428 more local addresses
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzlctetvwshhm.online
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzhtrzbnwgqjj.website
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zzazz.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zz3r0.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zz.bdstatic.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zyxyfy.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using only locally-known addresses for zyv6no-launches.appsflyersdk.com
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:56:22] daemon.info: dnsmasq[1]: using 88428 more local addresses
+[2026年12月9日 GMT+8 15:56:24] user.notice: adblock-fast: [DNSM] Probing heartbeat.mossdef.org for 10 seconds [✓]
+[2026年12月9日 GMT+8 15:56:25] user.notice: adblock-fast: [STAT] adblock-fast 1.2.4-r4 is blocking 88429 domains (with dnsmasq.servers)
+[2026年12月9日 GMT+8 15:56:25] user.notice: adblock-fast: [WARN] Recommended packages are missing: gawk, grep, sed, coreutils-sort!
+[2026年12月9日 GMT+8 15:56:34] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 15:57:38] daemon.notice: hostapd: phy2-ap0: AP-STA-DISCONNECTED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 15:57:40] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[2026年12月9日 GMT+8 15:57:40] daemon.info: dnsmasq: jail (21347) exited with exit: 0
+[2026年12月9日 GMT+8 15:57:43] daemon.info: ucode[6920]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 8000
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP DHCPv6 no-Lua TFTP conntrack no-ipset nftset auth DNSSEC no-ID loop-detect inotify dumpfile
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq-dhcp[1]: DHCP, IP range 192.168.10.100 -- 192.168.10.249, lease time 12h
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 2 names
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: read /tmp/hosts/odhcpd.hosts.lan - 20 names
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq-dhcp[1]: read /etc/ethers - 0 addresses
+[2026年12月9日 GMT+8 15:57:43] daemon.err: dnsmasq[1]: cannot read /var/run/adblock-fast/dnsmasq.servers: No such file or directory
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:57:43] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:57:43] user.notice: adblock-fast: [STOP] Stopping adblock-fast 1.2.4-r4... [✓]
+[2026年12月9日 GMT+8 15:57:44] user.notice: adblock-fast: [WARN] Recommended packages are missing: gawk, grep, sed, coreutils-sort; install them by running:!
+[2026年12月9日 GMT+8 15:57:44] user.notice: adblock-fast: apk update; apk add gawk grep sed coreutils-sort;[INIT] Force-reloading adblock-fast 1.2.4-r4...
+[2026年12月9日 GMT+8 15:57:44] user.notice: adblock-fast: [ DL ] Blocked List: AdAway (hosts) [✓]
+[2026年12月9日 GMT+8 15:57:45] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:57:45] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:57:45] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 15:57:45] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b Xiaomi-15-Pro
+[2026年12月9日 GMT+8 15:57:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 15:57:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 15:57:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:57:49] user.notice: adblock-fast: [ DL ] Blocked List: AdZero - HaGeZi Light (domains) [✓]
+[2026年12月9日 GMT+8 15:57:50] user.notice: adblock-fast: [ DL ] Blocked List: anti-AD (domains) [✓]
+[2026年12月9日 GMT+8 15:57:53] user.notice: adblock-fast: [PROC] Sorting combined block-list [✓]
+[2026年12月9日 GMT+8 15:58:06] user.notice: adblock-fast: [PROC] Optimizing combined block-list [✓]
+[2026年12月9日 GMT+8 15:58:07] user.notice: adblock-fast: [PROC] Removing allowed domains from combined block-list [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [PROC] Formatting combined block-list file [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [PROC] Explicitly allowing domains in dnsmasq.servers [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [PROC] Setting up dnsmasq.servers file [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [PROC] Removing temporary files [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [DNSM] Updating dnsmasq configuration [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [DNSM] Testing dnsmasq.servers configuration [✓]
+[2026年12月9日 GMT+8 15:58:08] user.notice: adblock-fast: [DNSM] Sanity check for dnsmasq.servers TLDs [✓]
+[2026年12月9日 GMT+8 15:58:09] user.notice: adblock-fast: [DNSM] Sanity check for dnsmasq.servers leading dots [✓]
+[2026年12月9日 GMT+8 15:58:09] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[2026年12月9日 GMT+8 15:58:09] daemon.info: dnsmasq: jail (22649) exited with exit: 0
+[2026年12月9日 GMT+8 15:58:12] user.notice: adblock-fast: [DNSM] Restarting dnsmasq [✓]
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 8000
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP DHCPv6 no-Lua TFTP conntrack no-ipset nftset auth DNSSEC no-ID loop-detect inotify dumpfile
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq-dhcp[1]: DHCP, IP range 192.168.10.100 -- 192.168.10.249, lease time 12h
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 2 names
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq[1]: read /tmp/hosts/odhcpd.hosts.lan - 20 names
+[2026年12月9日 GMT+8 15:58:12] daemon.info: dnsmasq-dhcp[1]: read /etc/ethers - 0 addresses
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzzmxvoxooaat.site
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzybrnbumgxif.space
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzyanhushi.com
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzxzemoirgkui.website
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzxvxomlkpvcl.website
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzxbmbkhljshw.online
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using only locally-known addresses for zzwoijqhphevn.site
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:58:13] daemon.info: dnsmasq[1]: using 157647 more local addresses
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using nameserver 221.7.128.68#53
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using nameserver 221.7.136.68#53
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4000:9000:221:7:128:68#53
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using nameserver 2408:8001:4010:9000:221:7:136:68#53
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzzmxvoxooaat.site
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzycj.com
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzybrnbumgxif.space
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzyanhushi.com
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzxzemoirgkui.website
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzxvxomlkpvcl.website
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzxbmbkhljshw.online
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using only locally-known addresses for zzwoijqhphevn.site
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using standard nameservers for cdn.jsdelivr.net
+[2026年12月9日 GMT+8 15:58:14] daemon.info: dnsmasq[1]: using 157647 more local addresses
+[2026年12月9日 GMT+8 15:58:15] user.notice: adblock-fast: [DNSM] Probing heartbeat.mossdef.org for 10 seconds [✓]
+[2026年12月9日 GMT+8 15:58:16] user.notice: adblock-fast: [STAT] adblock-fast 1.2.4-r4 is blocking 157648 domains (with dnsmasq.servers)
+[2026年12月9日 GMT+8 15:58:16] user.notice: adblock-fast: [WARN] Recommended packages are missing: gawk, grep, sed, coreutils-sort!
+[2026年12月9日 GMT+8 15:58:41] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 15:59:00] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:59:07] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:59:46] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:00:21] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:00:50] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:01:55] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:02:21] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: dns.msftncsi.com
+[2026年12月9日 GMT+8 16:02:40] daemon.info: ucode[6920]: wifiroam: event client_leave E6:74:4D:F1:47:A3 E6:74:4D:F1:47:A3 XWRT
+[2026年12月9日 GMT+8 16:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:03:00] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:03:12] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:03:19] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:04:04] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:04:33] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:05:09] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:06:13] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:07:18] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:07:25] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:07:31] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:08:22] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:08:45] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:09:27] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:10:31] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:11:36] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:11:38] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:11:43] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:12:41] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:12:58] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:13:45] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:14:32] daemon.err: hostapd: phy0-ap0: nl80211: kernel reports: key addition failed
+[2026年12月9日 GMT+8 16:14:32] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 16:14:32] daemon.notice: hostapd: phy0-ap0: AP-STA-CONNECTED be:ca:4f:99:d2:9b auth_alg=ft
+[2026年12月9日 GMT+8 16:14:33] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 16:14:33] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 16:14:33] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 16:14:33] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b Xiaomi-15-Pro
+[2026年12月9日 GMT+8 16:14:33] daemon.info: ucode[6920]: wifiroam: event roam_move BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest → XWRT
+[2026年12月9日 GMT+8 16:14:39] daemon.info: ucode[6920]: wifiroam: event roam_steer BE:CA:4F:99:D2:9B Xiaomi-15-Pro rssi=-82 < -70
+[2026年12月9日 GMT+8 16:14:39] daemon.notice: hostapd: phy0-ap0: BSS-TM-RESP be:ca:4f:99:d2:9b status_code=7 bss_termination_delay=0
+[2026年12月9日 GMT+8 16:14:40] daemon.info: ucode[6920]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 16:14:40] daemon.notice: hostapd: phy0-ap0: AP-STA-DISCONNECTED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 16:14:40] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: disassociated due to inactivity
+[2026年12月9日 GMT+8 16:14:40] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 16:14:40] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 16:14:40] daemon.notice: hostapd: phy2-ap0: AP-STA-CONNECTED e6:74:4d:f1:47:a3 auth_alg=open
+[2026年12月9日 GMT+8 16:14:40] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 RADIUS: starting accounting session F0EFF6B95AA517ED
+[2026年12月9日 GMT+8 16:14:40] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 16:14:40] daemon.notice: hostapd: phy2-ap0: EAPOL-4WAY-HS-COMPLETED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 16:14:41] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 16:14:41] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3 Xiaomi-15-Pro
+[2026年12月9日 GMT+8 16:14:41] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: deauthenticated due to inactivity (timer DEAUTH/REMOVE)
+[2026年12月9日 GMT+8 16:14:43] daemon.info: ucode[6920]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 16:14:49] daemon.info: ucode[6920]: wifiroam: event roam_steer E6:74:4D:F1:47:A3 Xiaomi-15-Pro rssi=-84 < -70
+[2026年12月9日 GMT+8 16:14:49] daemon.notice: hostapd: phy2-ap0: BSS-TM-RESP e6:74:4d:f1:47:a3 status_code=7 bss_termination_delay=0
+[2026年12月9日 GMT+8 16:14:49] daemon.info: ucode[6920]: wifiroam: event client_join E6:74:4D:F1:47:A3 Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 16:14:50] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:14:50] daemon.notice: hostapd: phy2-ap0: AP-STA-DISCONNECTED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 16:14:50] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: disassociated due to inactivity
+[2026年12月9日 GMT+8 16:14:51] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: deauthenticated due to inactivity (timer DEAUTH/REMOVE)
+[2026年12月9日 GMT+8 16:15:50] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:15:54] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:15:56] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:16:59] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:17:10] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:18:03] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:19:08] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:19:50] daemon.info: ucode[6920]: wifiroam: event client_leave BE:CA:4F:99:D2:9B BE:CA:4F:99:D2:9B XWRT
+[2026年12月9日 GMT+8 16:20:00] daemon.info: ucode[6920]: wifiroam: event client_leave E6:74:4D:F1:47:A3 Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 16:20:02] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:20:08] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:20:12] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:21:17] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:21:22] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:22:21] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:23:26] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:24:15] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:24:20] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:24:30] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:25:34] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:25:35] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:26:39] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:27:44] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:27:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:27:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 16:27:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 16:28:28] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:28:33] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:28:48] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:29:47] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:29:53] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:30:57] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:32:02] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:32:41] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:32:45] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:32:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:33:06] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:33:16] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:33:59] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:34:11] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:35:15] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:36:20] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:36:53] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:36:58] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:37:24] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:37:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:38:12] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:38:29] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:39:33] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:40:38] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:41:06] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:41:10] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:41:42] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:42:25] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:42:47] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:42:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:43:51] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:44:56] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:45:18] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:45:22] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:46:00] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:46:38] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:47:05] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:47:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:47:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:47:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:48:09] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:49:14] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:49:30] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:49:36] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:50:18] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:50:50] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:51:23] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:52:27] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 16:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:52:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:53:30] daemon.info: ucode[14054]: wifiroam: migrated backhaul mode to auto
+[2026年12月9日 GMT+8 16:53:30] daemon.info: ucode[14054]: wifiroam: self: DC:D8:7C:54:4A:1D 192.168.10.1 XWRT
+[2026年12月9日 GMT+8 16:53:30] daemon.info: ucode[14054]: wifiroam: ban: 0 device(s) blocked
+[2026年12月9日 GMT+8 16:53:30] daemon.info: ucode[14054]: wifiroam: started role=cap
+[2026年12月9日 GMT+8 16:53:32] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:53:33] daemon.info: ucode[14054]: wifiroam: event ap_online DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 16:53:43] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:53:48] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:54:02] daemon.info: ucode[14054]: wifiroam: event ap_online DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 16:54:36] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:55:02] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:55:17] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:55:41] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:56:32] daemon.info: ucode[14054]: wifiroam: event backhaul_apply  - ver=3 wired_only
+[2026年12月9日 GMT+8 16:56:33] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 16:56:33] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 16:56:33] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 16:56:33] daemon.info: ucode[14054]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 16:56:45] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:57:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:57:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 16:57:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 16:57:50] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:57:55] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:58:54] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 16:59:15] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:59:29] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 16:59:59] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:01:03] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:02:07] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:02:08] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 17:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 17:02:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 17:03:13] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:03:27] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:03:41] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:04:17] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:05:22] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:06:20] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:06:26] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:07:31] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:07:39] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 17:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 17:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 17:07:53] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:08:35] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:09:40] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:10:32] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:10:44] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:11:49] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:11:51] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:12:07] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lq.bytelb.net
+[2026年12月9日 GMT+8 17:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 17:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:12:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:12:53] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:13:58] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:14:45] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:15:02] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:16:04] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:16:07] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:16:19] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:16:50] daemon.info: ucode[28205]: wifiroam: self: DC:D8:7C:54:4A:1D 192.168.10.1 XWRT
+[2026年12月9日 GMT+8 17:16:50] daemon.info: ucode[28205]: wifiroam: ban: 0 device(s) blocked
+[2026年12月9日 GMT+8 17:16:50] daemon.info: ucode[28205]: wifiroam: started role=cap
+[2026年12月9日 GMT+8 17:16:52] daemon.info: ucode[28205]: wifiroam: event ap_online DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 17:17:12] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:17:19] daemon.info: ucode[28205]: wifiroam: event ap_online DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 17:17:45] daemon.info: ucode[28205]: wifiroam: event backhaul_apply  - ver=4 mesh ch=149
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:17:45] daemon.info: ucode[28205]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:17:45] daemon.notice: netifd: radio0 (28756): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: wpa_supplicant[3266]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.399103] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.519059] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.521327] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.523457] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.529892] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: wpa_supplicant[3266]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: netifd: radio0 (28756): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: netifd: radio0 (28756): wifi-scripts: Preparing interface: phy0-mesh0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: netifd: radio0 (28756): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.902643] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 35, encap 2 decap 2
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.919255] br-lan: port 5(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.919303] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.923690] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:17:46] kern.info: [13652.930145] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->ENABLED
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:17:46] daemon.notice: wpa_supplicant[3266]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:17:46] kern.warn: [13653.041769] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:17:47] daemon.notice: wpa_supplicant[3266]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:17:47] kern.warn: [13653.264847] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 17:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:17:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:18:16] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:18:19] daemon.notice: netifd: Network device 'lan1' link is down
+[2026年12月9日 GMT+8 17:18:19] kern.info: [13685.678970] br-lan: port 1(lan1) entered disabled state
+[2026年12月9日 GMT+8 17:18:19] kern.info: [13685.698305] qca-ppe 3a000000.ppe lan1: Link is Down
+[2026年12月9日 GMT+8 17:18:49] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 17:18:49] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 17:18:49] daemon.notice: hostapd: phy2-ap0: AP-STA-CONNECTED e6:74:4d:f1:47:a3 auth_alg=open
+[2026年12月9日 GMT+8 17:18:49] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 RADIUS: starting accounting session 7036CD066F9520BA
+[2026年12月9日 GMT+8 17:18:49] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 17:18:49] daemon.notice: hostapd: phy2-ap0: EAPOL-4WAY-HS-COMPLETED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:18:49] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:18:49] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3 Xiaomi-15-Pro
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: backhaul selfcheck failed: mesh
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: event backhaul_fallback  - mesh failed: 运行时自检失败（mesh）
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: event backhaul_apply  - ver=5 wds
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: event backhaul_apply  - fallback mesh -> wds
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: netifd: radio0 (29447): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: wpa_supplicant[3266]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: wpa_supplicant[3266]: Remove interface phy0-mesh0
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13716.587895] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13716.587956] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13716.593220] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: event ap_offline DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13717.053959] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 31, encap 2 decap 2
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13717.071290] br-lan: port 5(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13717.071338] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13717.075728] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:18:50] kern.info: [13717.094536] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: netifd: radio0 (29447): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: netifd: radio0 (29447): wifi-scripts: Preparing interface: phy0-ap1
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: netifd: radio0 (29447): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->HT_SCAN
+[2026年12月9日 GMT+8 17:18:50] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:18:50] daemon.info: ucode[28205]: wifiroam: event client_join E6:74:4D:F1:47:A3 Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.545957] br-lan: port 5(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.546010] br-lan: port 5(phy0-ap0) entered forwarding state
+[2026年12月9日 GMT+8 17:18:51] daemon.notice: netifd: Network device 'phy0-ap0' link is up
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.655624] br-lan: port 8(phy0-ap1) entered blocking state
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.655673] br-lan: port 8(phy0-ap1) entered disabled state
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.660099] ath11k c000000.wifi phy0-ap1: entered allmulticast mode
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.666631] ath11k c000000.wifi phy0-ap1: entered promiscuous mode
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.676060] nss-wifi-drv 39000000.nss: vdev 2 on radio 0 is interface 36, encap 2 decap 2
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.680339] br-lan: port 8(phy0-ap1) entered blocking state
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.686323] br-lan: port 8(phy0-ap1) entered forwarding state
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.692993] br-lan: port 8(phy0-ap1) entered disabled state
+[2026年12月9日 GMT+8 17:18:51] daemon.notice: netifd: Network device 'phy0-ap1' link is up
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.708405] br-lan: port 8(phy0-ap1) entered blocking state
+[2026年12月9日 GMT+8 17:18:51] kern.info: [13717.708447] br-lan: port 8(phy0-ap1) entered forwarding state
+[2026年12月9日 GMT+8 17:18:51] daemon.notice: hostapd: phy0-ap0: interface state HT_SCAN->ENABLED
+[2026年12月9日 GMT+8 17:18:51] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:18:58] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:18:59] daemon.notice: hostapd: phy2-ap0: AP-STA-DISCONNECTED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:19:00] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 17:19:00] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 17:19:00] daemon.notice: hostapd: phy0-ap0: AP-STA-CONNECTED be:ca:4f:99:d2:9b auth_alg=open
+[2026年12月9日 GMT+8 17:19:00] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b RADIUS: starting accounting session 2754A7861A861237
+[2026年12月9日 GMT+8 17:19:00] daemon.info: hostapd: phy0-ap0: STA be:ca:4f:99:d2:9b WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 17:19:00] daemon.notice: hostapd: phy0-ap0: EAPOL-4WAY-HS-COMPLETED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:19:00] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:19:00] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b Xiaomi-15-Pro
+[2026年12月9日 GMT+8 17:19:10] daemon.info: ucode[28205]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 17:19:20] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:19:49] kern.info: [13776.159741] qca-ppe 3a000000.ppe lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 17:19:49] kern.info: [13776.159815] br-lan: port 1(lan1) entered blocking state
+[2026年12月9日 GMT+8 17:19:49] kern.info: [13776.166237] br-lan: port 1(lan1) entered forwarding state
+[2026年12月9日 GMT+8 17:19:49] daemon.notice: netifd: Network device 'lan1' link is up
+[2026年12月9日 GMT+8 17:19:50] daemon.info: ucode[28205]: wifiroam: event client_join 10:FF:E0:E5:11:9F DESKTOP-9NUQH4K XWRT
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 17:19:52] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70 XWRTtest
+[2026年12月9日 GMT+8 17:19:59] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: dns.msftncsi.com
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[28205]: wifiroam: event ap_online DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 17:19:59] daemon.info: ucode[28205]: wifiroam: event roam_move 10:FF:E0:E5:11:9F DESKTOP-9NUQH4K XWRT → XWRTtest
+[2026年12月9日 GMT+8 17:19:59] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 17:19:59] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70 XWRTtest
+[2026年12月9日 GMT+8 17:19:59] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 17:19:59] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70 XWRTtest
+[2026年12月9日 GMT+8 17:19:59] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70
+[2026年12月9日 GMT+8 17:19:59] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.112 dc:d8:7c:5b:79:70 XWRTtest
+[2026年12月9日 GMT+8 17:20:00] daemon.info: ucode[28205]: wifiroam: event client_leave 10:FF:E0:E5:11:9F DESKTOP-9NUQH4K XWRT
+[2026年12月9日 GMT+8 17:20:04] daemon.info: ucode[28205]: wifiroam: event backhaul_apply  - ver=6 mesh ch=149
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: wpa_supplicant[3266]: Set MLD config: [ ]
+[2026年12月9日 GMT+8 17:20:04] daemon.info: ucode[28205]: wifiroam: backhaul wifi reload rc=0
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: netifd: radio0 (31136): wifi-scripts: Starting
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: wpa_supplicant[3266]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: Set new config for phy phy0: /var/run/hostapd-phy0.conf
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: Restart interface for phy phy0
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: Remove interface 'phy0'
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: phy0-ap0: interface state ENABLED->DISABLED
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: phy0-ap1: AP-DISABLED
+[2026年12月9日 GMT+8 17:20:04] daemon.notice: hostapd: phy0-ap1: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.217396] br-lan: port 8(phy0-ap1) entered disabled state
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.286971] ath11k c000000.wifi phy0-ap1 (unregistering): left allmulticast mode
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.287026] ath11k c000000.wifi phy0-ap1 (unregistering): left promiscuous mode
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.293457] br-lan: port 8(phy0-ap1) entered disabled state
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: netifd: Network device 'phy0-ap1' link is down
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: nl80211: Failed to remove interface phy0-ap1 from bridge br-lan: No such device
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: phy0-ap0: AP-STA-DISCONNECTED be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: phy0-ap0: AP-DISABLED
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: phy0-ap0: CTRL-EVENT-TERMINATING
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: hostapd: nl80211: deinit ifname=phy0-ap0 disabled_11b_rates=0
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.576571] ath11k c000000.wifi phy0-ap0: left allmulticast mode
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.576633] ath11k c000000.wifi phy0-ap0: left promiscuous mode
+[2026年12月9日 GMT+8 17:20:05] kern.info: [13791.581802] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: netifd: Network device 'phy0-ap0' link is down
+[2026年12月9日 GMT+8 17:20:05] daemon.info: dnsmasq-dhcp[1]: DHCPDISCOVER(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:20:05] daemon.info: dnsmasq-dhcp[1]: DHCPOFFER(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:20:05] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b
+[2026年12月9日 GMT+8 17:20:05] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.235 be:ca:4f:99:d2:9b Xiaomi-15-Pro
+[2026年12月9日 GMT+8 17:20:05] daemon.notice: wpa_supplicant[3266]: Set new config for phy phy0
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: netifd: radio0 (31136): wifi-scripts: Preparing interface: phy0-ap0
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: netifd: radio0 (31136): wifi-scripts: Preparing interface: phy0-mesh0
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: netifd: radio0 (31136): wifi-scripts: Configuring 'phy0' distance: 0
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: wpa_supplicant[3266]: Start pending MLD interfaces
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: hostapd: Configuration file: <inline> (phy phy0) --> new PHY
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: hostapd: Configuration file: Reading configuration file '<inline>'
+[2026年12月9日 GMT+8 17:20:06] kern.info: [13792.316984] nss-wifi-drv 39000000.nss: vdev 0 on radio 0 is interface 34, encap 2 decap 2
+[2026年12月9日 GMT+8 17:20:06] kern.info: [13792.336325] br-lan: port 5(phy0-ap0) entered blocking state
+[2026年12月9日 GMT+8 17:20:06] kern.info: [13792.336373] br-lan: port 5(phy0-ap0) entered disabled state
+[2026年12月9日 GMT+8 17:20:06] kern.info: [13792.340992] ath11k c000000.wifi phy0-ap0: entered allmulticast mode
+[2026年12月9日 GMT+8 17:20:06] kern.info: [13792.347883] ath11k c000000.wifi phy0-ap0: entered promiscuous mode
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: hostapd: phy0-ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: wpa_supplicant[3266]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:20:06] kern.warn: [13792.356223] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: hostapd: phy0-ap0: interface state COUNTRY_UPDATE->ENABLED
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: hostapd: phy0-ap0: AP-ENABLED
+[2026年12月9日 GMT+8 17:20:06] daemon.notice: wpa_supplicant[3266]: Failed to bring up device phy0-mesh0: RTNETLINK answers: Not supported
+[2026年12月9日 GMT+8 17:20:06] kern.warn: [13792.729038] ath11k c000000.wifi: failed to give vdev 2 to the NSS firmware: -95
+[2026年12月9日 GMT+8 17:20:09] daemon.info: ucode[28205]: wifiroam: event client_join BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRTtest
+[2026年12月9日 GMT+8 17:20:09] daemon.info: ucode[28205]: wifiroam: event roam_move BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT → XWRTtest
+[2026年12月9日 GMT+8 17:20:10] daemon.info: ucode[28205]: wifiroam: event client_leave BE:CA:4F:99:D2:9B Xiaomi-15-Pro XWRT
+[2026年12月9日 GMT+8 17:20:16] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:20:25] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:20:27] kern.info: [13813.597113] br-lan: port 1(lan1) entered disabled state
+[2026年12月9日 GMT+8 17:20:27] daemon.notice: netifd: Network device 'lan1' link is down
+[2026年12月9日 GMT+8 17:20:27] kern.info: [13813.616104] qca-ppe 3a000000.ppe lan1: Link is Down
+[2026年12月9日 GMT+8 17:20:30] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 17:20:30] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: phy2-ap0: AP-STA-CONNECTED e6:74:4d:f1:47:a3 auth_alg=open
+[2026年12月9日 GMT+8 17:20:30] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 RADIUS: starting accounting session 37319B76568CBB73
+[2026年12月9日 GMT+8 17:20:30] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 17:20:30] daemon.notice: hostapd: phy2-ap0: EAPOL-4WAY-HS-COMPLETED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:20:30] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3 Xiaomi-15-Pro
+[2026年12月9日 GMT+8 17:21:00] daemon.info: ucode[28205]: wifiroam: event ap_offline DC:D8:7C:5B:79:70 - XWRTtest
+[2026年12月9日 GMT+8 17:21:30] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:22:03] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: dns.msftncsi.com
+[2026年12月9日 GMT+8 17:22:13] daemon.notice: hostapd: phy2-ap0: AP-STA-DISCONNECTED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:22:16] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: authenticated
+[2026年12月9日 GMT+8 17:22:16] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 IEEE 802.11: associated (aid 1)
+[2026年12月9日 GMT+8 17:22:16] daemon.notice: hostapd: phy2-ap0: AP-STA-CONNECTED e6:74:4d:f1:47:a3 auth_alg=open
+[2026年12月9日 GMT+8 17:22:16] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 RADIUS: starting accounting session B63D495F3170B07B
+[2026年12月9日 GMT+8 17:22:16] daemon.info: hostapd: phy2-ap0: STA e6:74:4d:f1:47:a3 WPA: pairwise key handshake completed (RSN)
+[2026年12月9日 GMT+8 17:22:16] daemon.notice: hostapd: phy2-ap0: EAPOL-4WAY-HS-COMPLETED e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:22:16] daemon.info: dnsmasq-dhcp[1]: DHCPREQUEST(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3
+[2026年12月9日 GMT+8 17:22:16] daemon.info: dnsmasq-dhcp[1]: DHCPACK(br-lan) 192.168.10.184 e6:74:4d:f1:47:a3 Xiaomi-15-Pro
+[2026年12月9日 GMT+8 17:22:34] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 17:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:22:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 17:23:10] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 17:23:38] daemon.err: watch[18269]: Command failed: ubus call service delete { "name": "adzero-dns" } (Not found)
+[2026年12月9日 GMT+8 17:24:13] kern.info: [14039.275233] qca-ppe 3a000000.ppe lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[2026年12月9日 GMT+8 17:24:13] kern.info: [14039.275301] br-lan: port 1(lan1) entered blocking state
+[2026年12月9日 GMT+8 17:24:13] kern.info: [14039.281722] br-lan: port 1(lan1) entered forwarding state
+[2026年12月9日 GMT+8 17:24:13] daemon.notice: netifd: Network device 'lan1' link is up
