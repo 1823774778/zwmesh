@@ -1,0 +1,11 @@
+2026年12月9日 GMT+8 15:05:31] daemon.info: ucode[1724]: wifiroam: self: DC:D8:7C:54:4A:1D 192.168.10.1 XWRT
+[2026年12月9日 GMT+8 15:05:31] daemon.info: ucode[1724]: wifiroam: ban: 0 device(s) blocked
+[2026年12月9日 GMT+8 15:05:31] daemon.info: ucode[1724]: wifiroam: started role=cap
+[2026年12月9日 GMT+8 15:05:41] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: cn.ntp.org.cn
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.fe-tiktok-og-sgcentral-rowttp.my.tiktok-row.net
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.hl.bytelb.net
+[2026年12月9日 GMT+8 15:07:49] daemon.warn: dnsmasq[1]: possible DNS-rebind attack detected: inner-all.toutiao-internal-all2-v3.lf.bytelb.net
